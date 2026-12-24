@@ -4,11 +4,11 @@
    "failures": 0,
    "alerted": false,
    "seeded": true,
-   "lastOk": "2026-12-23T17:37:54.786Z",
+   "lastOk": "2026-12-24T02:56:28.146Z",
    "lastCount": 9
   },
   "geo": {
-   "failures": 144,
+   "failures": 145,
    "alerted": true,
    "seeded": true,
    "lastOk": "2026-10-21T01:02:02.643Z",
@@ -16,22 +16,22 @@
    "lastError": "HTTP 403: https://geo-online.co.jp/news/"
   },
   "hmv": {
-   "failures": 0,
+   "failures": 1,
    "alerted": false,
    "seeded": true,
    "lastOk": "2026-12-23T17:37:54.786Z",
    "lastCount": 0,
-   "lastError": "HTTP 503: https://www.hmv.co.jp/news/"
+   "lastError": "リンクが0件（ページ構造の変化かJS描画）"
   },
   "pokemon-official": {
    "failures": 0,
    "alerted": false,
    "seeded": true,
-   "lastOk": "2026-12-23T17:37:54.786Z",
+   "lastOk": "2026-12-24T02:56:28.146Z",
    "lastCount": 15
   }
  },
- "updatedAt": "2026-12-23T17:37:54.786Z",
+ "updatedAt": "2026-12-24T02:56:28.146Z",
  "manualLinks": [
   {
    "name": "ポケモンセンターオンライン お知らせ",
