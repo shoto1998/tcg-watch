@@ -4,11 +4,11 @@
    "failures": 0,
    "alerted": false,
    "seeded": true,
-   "lastOk": "2026-12-24T17:28:02.069Z",
+   "lastOk": "2026-12-25T02:47:13.438Z",
    "lastCount": 8
   },
   "geo": {
-   "failures": 146,
+   "failures": 147,
    "alerted": true,
    "seeded": true,
    "lastOk": "2026-10-21T01:02:02.643Z",
@@ -16,8 +16,8 @@
    "lastError": "HTTP 403: https://geo-online.co.jp/news/"
   },
   "hmv": {
-   "failures": 2,
-   "alerted": false,
+   "failures": 3,
+   "alerted": true,
    "seeded": true,
    "lastOk": "2026-12-23T17:37:54.786Z",
    "lastCount": 0,
@@ -27,11 +27,11 @@
    "failures": 0,
    "alerted": false,
    "seeded": true,
-   "lastOk": "2026-12-24T17:28:02.069Z",
+   "lastOk": "2026-12-25T02:47:13.438Z",
    "lastCount": 15
   }
  },
- "updatedAt": "2026-12-24T17:28:02.069Z",
+ "updatedAt": "2026-12-25T02:47:13.438Z",
  "manualLinks": [
   {
    "name": "ポケモンセンターオンライン お知らせ",
